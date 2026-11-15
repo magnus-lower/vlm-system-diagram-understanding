@@ -20,7 +20,7 @@ The project compares seven different methods, which are Zero-shot, One-shot, Con
 - `from papers/` - Contains the adapted methods from previous research.
 - `prompts/` - Contains the prompts that were used in this experiment.
 - `resources/` - Contains the additional context and diagram notation.
-- `input/` - Contains the relevant system diagrams.
+- `input/` - Contains the relevant system diagrams. See `input/README.md` for their original sources.
 - `ground_truth/` - Contains the manually created Ground Truth.
 - `evaluation/` - Contains the evaluated results.
 - `results/` - Contains the saved results from the model, as well as which configurations were used.
